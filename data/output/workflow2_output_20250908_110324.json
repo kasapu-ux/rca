@@ -1,0 +1,152 @@
+{
+  "success": true,
+  "message": "Part analysis completed successfully",
+  "summary": {
+    "file_type": "2D",
+    "part_info": {
+      "part_number": "PLA010",
+      "description": null,
+      "revision": null,
+      "aliases": [],
+      "file_name": "PLA010_8.pdf"
+    },
+    "material_and_finish": {
+      "material": null,
+      "finish": null,
+      "heat_treatment": null
+    },
+    "tolerances": {
+      "general_linear": {
+        "two_place_decimal_mm": 0.254,
+        "three_place_decimal_mm": 0.127,
+        "one_place_decimal_mm": 0.508
+      },
+      "general_angular_degrees": 0.5
+    },
+    "features": {
+      "holes": [],
+      "threads": [],
+      "chamfers": []
+    },
+    "manufacturing_notes": {
+      "summary": ""
+    }
+  },
+  "error_message": null,
+  "processing_time": 3.489769697189331,
+  "extraction_id": "61dff340-a5d1-4f7e-8d16-6d6b4fba4b7d",
+  "workflow_version": "2.0",
+  "confidence_scores": {},
+  "validation_results": {
+    "hole_validation": [],
+    "geometry_consistency": {},
+    "warnings": [
+      "Dimension inconsistency: max hole diameter 0mm > min bbox dimension 0mm"
+    ],
+    "consistency_checks": {
+      "holes_total": {
+        "calculated": 0,
+        "expected": 0,
+        "is_consistent": true
+      },
+      "dimension_consistency": {
+        "min_bbox_dimension": 0,
+        "max_hole_diameter": 0,
+        "is_consistent": false
+      },
+      "volume_consistency": {
+        "volume_mm3": 0,
+        "bbox_volume_mm3": 0,
+        "is_consistent": true
+      }
+    }
+  },
+  "3d_metadata": {
+    "source_file": "PLA010.STEP",
+    "file_format": "step",
+    "error": "No module named 'cascadio'"
+  },
+  "timestamp": "2025-09-08T11:03:24.615841Z",
+  "data_sources_used": [
+    "2D",
+    "3D"
+  ],
+  "warnings": [],
+  "errors": [],
+  "normalized_summary": {
+    "schema_version": "1.0.0",
+    "rfq_part_summary": {
+      "identifiers": {
+        "part_number": "PLA010",
+        "revision": null,
+        "description": null
+      },
+      "sources": {
+        "two_d": {
+          "file_name": "PLA010_8.pdf",
+          "extraction_id": "61dff340-a5d1-4f7e-8d16-6d6b4fba4b7d",
+          "processing_time_s": 3.489769697189331,
+          "success": true
+        },
+        "three_d": {
+          "file_name": "PLA010.STEP",
+          "file_format": "step"
+        }
+      },
+      "units": {
+        "length": "mm",
+        "area": "mm^2",
+        "volume": "mm^3"
+      },
+      "material_and_finish": {
+        "material": {
+          "name": null,
+          "standard": null
+        },
+        "finish": null,
+        "heat_treatment": null
+      },
+      "geometry_3d": {
+        "bounding_box_mm": {},
+        "solid_properties": {
+          "volume_mm3": 0,
+          "surface_area_mm2": 0,
+          "volume_utilization_ratio": 0,
+          "center_of_mass_mm": {},
+          "diagonal_length_mm": 0,
+          "min_wall_thickness_mm": 0
+        },
+        "mesh_stats": {}
+      },
+      "features": {
+        "holes": [],
+        "threads": [],
+        "chamfers": [],
+        "feature_counts": {
+          "holes_total": 0,
+          "threads_total": 0,
+          "chamfers_total": 0
+        }
+      },
+      "tolerances": {
+        "general_linear": {
+          "two_place_decimal_mm": 0.254,
+          "three_place_decimal_mm": 0.127,
+          "one_place_decimal_mm": 0.508
+        },
+        "general_angular_degrees": 0.5
+      },
+      "manufacturing_notes": {
+        "summary": ""
+      },
+      "rfq_quality_flags": {
+        "has_material": false,
+        "has_finish": false,
+        "has_any_tolerances": true,
+        "has_threads": false,
+        "has_3d_volume": false,
+        "data_consistency_issues": []
+      }
+    }
+  }
+}

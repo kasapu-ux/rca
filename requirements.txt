@@ -1,0 +1,25 @@
+# Core processing
+pdf2image
+Pillow
+pytesseract
+opencv-python
+numpy
+pandas
+
+# 3D CAD processing
+ezdxf
+open3d
+trimesh
+
+# LLM and AI
+google-generativeai
+requests
+
+# Data processing
+pydantic
+python-dotenv
+
+# Utilities
+python-multipart
+fastapi
+uvicorn

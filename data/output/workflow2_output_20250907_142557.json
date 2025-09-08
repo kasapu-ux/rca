@@ -1,0 +1,272 @@
+{
+  "success": true,
+  "message": "Part analysis completed successfully",
+  "summary": {
+    "file_type": "2D",
+    "part_info": {
+      "part_number": "A332160001",
+      "description": "HEATER CUP, ZONE 2",
+      "revision": "B",
+      "file_name": "A332160001_B.pdf",
+      "aliases": [
+        "332160"
+      ]
+    },
+    "material_and_finish": {
+      "material": "Aluminum 6061-T6",
+      "finish": null,
+      "heat_treatment": null,
+      "standard": "6061-T6"
+    },
+    "tolerances": {
+      "general_linear": {
+        "two_place_decimal_mm": 0.254,
+        "three_place_decimal_mm": 0.127,
+        "one_place_decimal_mm": 0.508
+      },
+      "general_angular_degrees": 0.5,
+      "dimensions_source_units": "inch"
+    },
+    "features": {
+      "holes": [
+        {
+          "type": "through",
+          "diameter_mm": 12.954,
+          "depth_mm": null,
+          "quantity": 1,
+          "confidence": 1,
+          "classification": "through",
+          "source": "2D",
+          "description": "0.510 THRU"
+        },
+        {
+          "type": "through",
+          "diameter_mm": 3.175,
+          "quantity": 3,
+          "description": "3X 0.125 THRU",
+          "confidence": 0.8,
+          "classification": "through",
+          "source": "2D"
+        }
+      ],
+      "threads": [],
+      "chamfers": [
+        {
+          "size_mm": 0.508,
+          "angle_degrees": 45,
+          "quantity": 2,
+          "confidence": 1,
+          "source": "2D",
+          "typical": true
+        }
+      ]
+    },
+    "manufacturing_notes": {
+      "summary": "Remove all burrs and break sharp edges. Tumble deburr parts for smooth edges and surfaces. 1. BREAK SHARP EDGES. 2. NO BURRS ALLOWED. 3. 4. PARTS TO BE CLEAN AND DRY. 5. PACKAGE TO PREVENT SHIPPING AND/OR HANDLING DAMAGE. All dimensions are in inches."
+    }
+  },
+  "error_message": null,
+  "processing_time": 11.004446744918823,
+  "extraction_id": "6ae0dd89-08fd-43e7-9454-a1fd8debb3d6",
+  "workflow_version": "2.0",
+  "confidence_scores": {
+    "front": 1.0,
+    "best_part_info": 1.0,
+    "best_material": 1.0
+  },
+  "validation_results": {
+    "hole_validation": [
+      {
+        "hole_diameter": 12.954,
+        "min_bbox_dimension": 18.415000289678574,
+        "is_valid": true,
+        "confidence": 1
+      },
+      {
+        "hole_diameter": 3.175,
+        "min_bbox_dimension": 18.415000289678574,
+        "is_valid": true,
+        "confidence": 0.8
+      }
+    ],
+    "geometry_consistency": {},
+    "warnings": [
+      "Hole quantity mismatch: calculated 4 vs expected 2"
+    ],
+    "consistency_checks": {
+      "holes_total": {
+        "calculated": 4,
+        "expected": 2,
+        "is_consistent": false
+      },
+      "dimension_consistency": {
+        "min_bbox_dimension": 18.415000289678574,
+        "max_hole_diameter": 12.954,
+        "is_consistent": true
+      },
+      "volume_consistency": {
+        "volume_mm3": 11212.188614005096,
+        "bbox_volume_mm3": 52893.71662539064,
+        "is_consistent": true
+      }
+    }
+  },
+  "3d_metadata": {
+    "source_file": "332160.STEP",
+    "file_format": "step",
+    "units": {
+      "length": "mm",
+      "area": "mm^2",
+      "volume": "mm^3"
+    },
+    "bounding_box_mm": {
+      "length_mm": 53.59400063753128,
+      "width_mm": 18.415000289678574,
+      "height_mm": 53.59400063753128
+    },
+    "bounding_box_center_mm": {
+      "x": 0.0,
+      "y": 9.207500144839287,
+      "z": 0.0
+    },
+    "bounding_box_volume_mm3": 52893.71662539064,
+    "volume_mm3": 11212.188614005096,
+    "volume_utilization_ratio": 0.21197581356237868,
+    "surface_area_mm2": 9776.12,
+    "center_of_mass_mm": {
+      "x": 0.0,
+      "y": 6.243319501169642,
+      "z": -9.282080753947498e-10
+    },
+    "diagonal_length_mm": 77.99837206211595,
+    "wall_thickness_mm": 7.525,
+    "mesh": {
+      "vertex_count": 3080,
+      "face_count": 3056
+    }
+  },
+  "timestamp": "2025-09-07T14:25:57.134652Z",
+  "data_sources_used": [
+    "2D",
+    "3D"
+  ],
+  "warnings": [],
+  "errors": [],
+  "normalized_summary": {
+    "schema_version": "1.0.0",
+    "rfq_part_summary": {
+      "identifiers": {
+        "part_number": "A332160001",
+        "revision": "B",
+        "description": "HEATER CUP, ZONE 2"
+      },
+      "sources": {
+        "two_d": {
+          "file_name": "A332160001_B.pdf",
+          "extraction_id": "6ae0dd89-08fd-43e7-9454-a1fd8debb3d6",
+          "processing_time_s": 11.004446744918823,
+          "success": true
+        },
+        "three_d": {
+          "file_name": "332160.STEP",
+          "file_format": "step"
+        }
+      },
+      "units": {
+        "length": "mm",
+        "area": "mm^2",
+        "volume": "mm^3"
+      },
+      "material_and_finish": {
+        "material": {
+          "name": "Aluminum 6061-T6",
+          "standard": "6061-T6"
+        },
+        "finish": null,
+        "heat_treatment": null
+      },
+      "geometry_3d": {
+        "bounding_box_mm": {
+          "length_mm": 53.59400063753128,
+          "width_mm": 18.415000289678574,
+          "height_mm": 53.59400063753128
+        },
+        "solid_properties": {
+          "volume_mm3": 11212.188614005096,
+          "surface_area_mm2": 9776.12,
+          "volume_utilization_ratio": 0.21197581356237868,
+          "center_of_mass_mm": {
+            "x": 0.0,
+            "y": 6.243319501169642,
+            "z": -9.282080753947498e-10
+          },
+          "diagonal_length_mm": 77.99837206211595,
+          "min_wall_thickness_mm": 7.525
+        },
+        "mesh_stats": {
+          "vertex_count": 3080,
+          "face_count": 3056
+        }
+      },
+      "features": {
+        "holes": [
+          {
+            "type": "through",
+            "diameter_mm": 12.954,
+            "depth_mm": null,
+            "quantity": 1,
+            "confidence": 1,
+            "classification": "through",
+            "source": "2D",
+            "description": "0.510 THRU"
+          },
+          {
+            "type": "through",
+            "diameter_mm": 3.175,
+            "quantity": 3,
+            "description": "3X 0.125 THRU",
+            "confidence": 0.8,
+            "classification": "through",
+            "source": "2D"
+          }
+        ],
+        "threads": [],
+        "chamfers": [
+          {
+            "size_mm": 0.508,
+            "angle_degrees": 45,
+            "quantity": 2,
+            "confidence": 1,
+            "source": "2D",
+            "typical": true
+          }
+        ],
+        "feature_counts": {
+          "holes_total": 4,
+          "threads_total": 0,
+          "chamfers_total": 2
+        }
+      },
+      "tolerances": {
+        "general_linear": {
+          "two_place_decimal_mm": 0.254,
+          "three_place_decimal_mm": 0.127,
+          "one_place_decimal_mm": 0.508
+        },
+        "general_angular_degrees": 0.5,
+        "dimensions_source_units": "inch"
+      },
+      "manufacturing_notes": {
+        "summary": "Remove all burrs and break sharp edges. Tumble deburr parts for smooth edges and surfaces. 1. BREAK SHARP EDGES. 2. NO BURRS ALLOWED. 3. 4. PARTS TO BE CLEAN AND DRY. 5. PACKAGE TO PREVENT SHIPPING AND/OR HANDLING DAMAGE. All dimensions are in inches."
+      },
+      "rfq_quality_flags": {
+        "has_material": true,
+        "has_finish": false,
+        "has_any_tolerances": true,
+        "has_threads": false,
+        "has_3d_volume": true,
+        "data_consistency_issues": []
+      }
+    }
+  }
+}
